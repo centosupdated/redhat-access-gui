@@ -1,9 +1,9 @@
-%global         package_version 1.0.0-3
+%global         package_version 1.0.0-6
 %global         package_name redhat-access-gui
 
 Name:           %{package_name}
 Version:        1.0.0
-Release:        3%{?release_suffix}%{?dist}
+Release:        6%{?release_suffix}%{?dist}
 Summary:        Red Hat Support Software Development Library
 Vendor:         Red Hat, Inc.
 Group:          Development/Libraries
@@ -57,6 +57,20 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/redhat-access-gui.de
 /usr/share/applications/redhat-access-gui.desktop
 
 %changelog
+* Tue Feb 25 2014 Dan Varga <dvarga@redhat.com> - 1.0.0-6
+- Fix treeview sensitivity
+- Resolves: bz1042983
+
+* Thu Feb 6 2014 Dan Varga <dvarga@redhat.com> - 1.0.0-5
+- Multiple UI tweaks, additional helper text, login fix
+- Resolves: bz1042928, bz1042940, bz1042983, bz1042988, bz1042931, bz1040394, bz1040361
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.0.0-4
+- Mass rebuild 2013-12-27
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.0.0-4
+- Mass rebuild 2013-12-27
+
 * Thu Nov 7 2013 Dan Varga <dvarga@redhat.com> - 1.0.0-3
 - Use scalable icons instead of stock icons
 - Resolves: bz985846
